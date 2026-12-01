@@ -34,5 +34,8 @@ return [
             'channel' => env('SLACK_BOT_USER_DEFAULT_CHANNEL'),
         ],
     ],
+    'payment_webhook' => [
+        'secret' => env('PAYMENT_WEBHOOK_SECRET'),
+    ],
 
 ];
